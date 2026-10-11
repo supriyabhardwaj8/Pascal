@@ -149,6 +149,10 @@ Pascal wasn't a chassis tweak — it was a full rework of every system that limi
 
 ## Acknowledgements
 Built by the SAE Club Micromouse team (**Team Mozzarella**) at UIET, Panjab University, which I led. Built on the design foundation of the earlier iteration, [Heisenberg](https://github.com/Drakren/Heisenberg). Full competition documentation available in [`APOGEE.pdf`](APOGEE.pdf); full hardware documentation available in [`PascalSchematic.pdf`](PascalSchematic.pdf) and [`MCUBoardSchematic.pdf`](MCUBoardSchematic.pdf).
+Officially entered at APOGEE '26 by teammates
+[Talha Mohammed](https://github.com/Drakren),
+[Ashish Kujur](https://github.com/ashpjk) and
+[Vedant Pathak](https://github.com/vedantpathak2020-hue)
 
 ---
 **Author:** Mohammed Talha · [LinkedIn](https://www.linkedin.com/in/talha-mohammed-13-04-eee)
